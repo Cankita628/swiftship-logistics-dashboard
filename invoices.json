@@ -1,0 +1,506 @@
+[
+  {
+    "invoice_id": "INV0001",
+    "order_id": "SS0001",
+    "carrier": "BlueDart",
+    "amount_usd": 262.01,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0002",
+    "order_id": "SS0002",
+    "carrier": "Delhivery",
+    "amount_usd": 600.67,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0003",
+    "order_id": "SS0003",
+    "carrier": "DTDC",
+    "amount_usd": 192.68,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0004",
+    "order_id": "SS0004",
+    "carrier": "BlueDart",
+    "amount_usd": 187.75,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0005",
+    "order_id": "SS0005",
+    "carrier": "Delhivery",
+    "amount_usd": 452.71,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0006",
+    "order_id": "SS0006",
+    "carrier": "DTDC",
+    "amount_usd": 273.48,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0007",
+    "order_id": "SS0007",
+    "carrier": "BlueDart",
+    "amount_usd": 242.13,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0008",
+    "order_id": "SS0008",
+    "carrier": "Delhivery",
+    "amount_usd": 228.62,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0009",
+    "order_id": "SS0009",
+    "carrier": "DTDC",
+    "amount_usd": 188.19,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0010",
+    "order_id": "SS0010",
+    "carrier": "BlueDart",
+    "amount_usd": 691.34,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0011",
+    "order_id": "SS0011",
+    "carrier": "Delhivery",
+    "amount_usd": 582.9,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0012",
+    "order_id": "SS0012",
+    "carrier": "DTDC",
+    "amount_usd": 216.5,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0013",
+    "order_id": "SS0013",
+    "carrier": "BlueDart",
+    "amount_usd": 528.96,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0014",
+    "order_id": "SS0014",
+    "carrier": "Delhivery",
+    "amount_usd": 559.41,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0015",
+    "order_id": "SS0015",
+    "carrier": "DTDC",
+    "amount_usd": 251.65,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0016",
+    "order_id": "SS0016",
+    "carrier": "BlueDart",
+    "amount_usd": 260.96,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0017",
+    "order_id": "SS0017",
+    "carrier": "Delhivery",
+    "amount_usd": 346.18,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0018",
+    "order_id": "SS0018",
+    "carrier": "DTDC",
+    "amount_usd": 663.32,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0019",
+    "order_id": "SS0019",
+    "carrier": "BlueDart",
+    "amount_usd": 329.16,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0020",
+    "order_id": "SS0020",
+    "carrier": "Delhivery",
+    "amount_usd": 408.97,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0021",
+    "order_id": "SS0021",
+    "carrier": "DTDC",
+    "amount_usd": 379.57,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0022",
+    "order_id": "SS0022",
+    "carrier": "BlueDart",
+    "amount_usd": 268.48,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0023",
+    "order_id": "SS0023",
+    "carrier": "Delhivery",
+    "amount_usd": 494.3,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0024",
+    "order_id": "SS0024",
+    "carrier": "DTDC",
+    "amount_usd": 259.99,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0025",
+    "order_id": "SS0025",
+    "carrier": "BlueDart",
+    "amount_usd": 571.97,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0026",
+    "order_id": "SS0026",
+    "carrier": "Delhivery",
+    "amount_usd": 404.85,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0027",
+    "order_id": "SS0027",
+    "carrier": "DTDC",
+    "amount_usd": 653.98,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0028",
+    "order_id": "SS0028",
+    "carrier": "BlueDart",
+    "amount_usd": 158.06,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0029",
+    "order_id": "SS0029",
+    "carrier": "Delhivery",
+    "amount_usd": 657.93,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0030",
+    "order_id": "SS0030",
+    "carrier": "DTDC",
+    "amount_usd": 272.54,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0031",
+    "order_id": "SS0031",
+    "carrier": "BlueDart",
+    "amount_usd": 501.05,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0032",
+    "order_id": "SS0032",
+    "carrier": "Delhivery",
+    "amount_usd": 424.82,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0033",
+    "order_id": "SS0033",
+    "carrier": "DTDC",
+    "amount_usd": 224.83,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0034",
+    "order_id": "SS0034",
+    "carrier": "BlueDart",
+    "amount_usd": 136.79,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0035",
+    "order_id": "SS0035",
+    "carrier": "Delhivery",
+    "amount_usd": 311.99,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0036",
+    "order_id": "SS0036",
+    "carrier": "DTDC",
+    "amount_usd": 688.63,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0037",
+    "order_id": "SS0037",
+    "carrier": "BlueDart",
+    "amount_usd": 628.14,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0038",
+    "order_id": "SS0038",
+    "carrier": "Delhivery",
+    "amount_usd": 529.38,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0039",
+    "order_id": "SS0039",
+    "carrier": "DTDC",
+    "amount_usd": 546.4,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0040",
+    "order_id": "SS0040",
+    "carrier": "BlueDart",
+    "amount_usd": 502.93,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0041",
+    "order_id": "SS0041",
+    "carrier": "Delhivery",
+    "amount_usd": 244.31,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0042",
+    "order_id": "SS0042",
+    "carrier": "DTDC",
+    "amount_usd": 522.86,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0043",
+    "order_id": "SS0043",
+    "carrier": "BlueDart",
+    "amount_usd": 567.41,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0044",
+    "order_id": "SS0044",
+    "carrier": "Delhivery",
+    "amount_usd": 715.16,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0045",
+    "order_id": "SS0045",
+    "carrier": "DTDC",
+    "amount_usd": 533.5,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0046",
+    "order_id": "SS0046",
+    "carrier": "BlueDart",
+    "amount_usd": 747.87,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0047",
+    "order_id": "SS0047",
+    "carrier": "Delhivery",
+    "amount_usd": 619.21,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0048",
+    "order_id": "SS0048",
+    "carrier": "DTDC",
+    "amount_usd": 445.14,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0049",
+    "order_id": "SS0049",
+    "carrier": "BlueDart",
+    "amount_usd": 491.51,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0050",
+    "order_id": "SS0050",
+    "carrier": "Delhivery",
+    "amount_usd": 320.37,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0051",
+    "order_id": "SS0051",
+    "carrier": "DTDC",
+    "amount_usd": 510.22,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0052",
+    "order_id": "SS0052",
+    "carrier": "BlueDart",
+    "amount_usd": 450.04,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0053",
+    "order_id": "SS0053",
+    "carrier": "Delhivery",
+    "amount_usd": 703.98,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0054",
+    "order_id": "SS0054",
+    "carrier": "DTDC",
+    "amount_usd": 514.42,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0055",
+    "order_id": "SS0055",
+    "carrier": "BlueDart",
+    "amount_usd": 567.02,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0056",
+    "order_id": "SS0056",
+    "carrier": "Delhivery",
+    "amount_usd": 249.46,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0057",
+    "order_id": "SS0057",
+    "carrier": "DTDC",
+    "amount_usd": 133.64,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0058",
+    "order_id": "SS0058",
+    "carrier": "BlueDart",
+    "amount_usd": 644.33,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0059",
+    "order_id": "SS0059",
+    "carrier": "Delhivery",
+    "amount_usd": 630.0,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV0060",
+    "order_id": "SS0060",
+    "carrier": "DTDC",
+    "amount_usd": 310.2,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV_DUP_0003",
+    "order_id": "SS0003",
+    "carrier": "DTDC",
+    "amount_usd": 192.68,
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV_CANCEL_17",
+    "order_id": "SS0017",
+    "carrier": "BlueDart",
+    "amount_usd": "$425.00",
+    "currency": "USD",
+    "invoice_status": "Issued"
+  },
+  {
+    "invoice_id": "INV_ORPHAN_1",
+    "order_id": "SS9998",
+    "carrier": "DTDC",
+    "amount_usd": "INR 2,500.00",
+    "currency": "INR",
+    "invoice_status": "Issued"
+  }
+]
